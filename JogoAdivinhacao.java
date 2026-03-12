@@ -14,7 +14,6 @@ public class JogoAdivinhacao {
         System.out.println(numeroSecreto);
 
 
-
         while (tentativa != numeroSecreto) {
             System.out.print("Digite seu palpite: ");
             tentativa = scanner.nextInt();
